@@ -65,7 +65,7 @@ Command format: `$[module letter][command ID][value]#`
 - Asyncio
 - Required Python packages (see `requirements.txt`)
 
-<img src="figure1.png" alt="Ground Station Interface" width="600" height="400">
+
 
 <!-- Or with a caption -->
 <figure>
